@@ -6,6 +6,28 @@ from muzica import play as play_muzica
 
 scor_total = 0
 
+print("===================================")
+print("                QUIZ               ")
+print("===================================")
+print("numele echipei:")
+print("            CeiMaiTariDinLume")
+print("===================================")
+print("       Georgiana Tronciu         ")
+print("       Sara                      ")
+print("       Matei Gabriel Cringasu    ")
+print("       Mihai                      ")
+print("       Matei Condrea               ")
+print("       Alex                       ")
+print("===================================")
+
+
+nume = input("Care e numele tau? ")
+
+print(f"Salut {nume}!")
+
+print("Succes! Ai fost inregistrat cu succes!")
+
+
 while True:
     alegere = int(input("Alege categoria: "))
 
@@ -23,23 +45,3 @@ while True:
         scor_total += play_muzica()
     else:
         print("Opțiune invalidă. Încearcă din nou.")
-    
-
-nume = input("Care e numele tau? ")
-
-print(f"Salut {nume}!")
-
-print("Succes! Ai fost inregistrat cu succes!")
-print("===================================")
-print("                QUIZ               ")
-print("===================================")
-print("numele echipei:")
-print("            CeiMaiTariDinLume")
-print("===================================")
-print("       Georgiana Tronciu         ")
-print("       Sara                      ")
-print("       Matei Gabriel Cringasu    ")
-print("       Mihai                      ")
-print("       Matei Condrea               ")
-print("       Alex                       ")
-print("===================================")
