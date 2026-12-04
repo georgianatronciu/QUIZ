@@ -24,5 +24,3 @@ def play():
         print("gresit")
     # la final returnam scorul
     return scor
-
-play() #apelul functiei
