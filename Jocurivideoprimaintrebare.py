@@ -16,7 +16,7 @@ def play():
         print("Corect,deoarece in enunt scria cand au aparut calculatoarele,si calculatoarele au aparut(estimata) in 1940.")
         scor+=1
     else:
-     print("Gresit.Deoarece in enunt scria cand au aparut calculatoarele,si calculatoarele au aparut(estimata) in 1940.Si dupa aceea au aparut in 1970-1980 au aparut calculatoarele in casa oamenilor.") 
+        print("Gresit.Deoarece in enunt scria cand au aparut calculatoarele,si calculatoarele au aparut(estimata) in 1940.Si dupa aceea au aparut in 1970-1980 au aparut calculatoarele in casa oamenilor.") 
      #==================
     i3=input("Minecraft a fost creeat de ____ si jocul a fost lansat in 2009 de catre el.").lower()
     if i3 == "notch":
