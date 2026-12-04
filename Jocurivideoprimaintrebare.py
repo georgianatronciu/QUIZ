@@ -23,5 +23,5 @@ def play():
         print("Bravo.Notch a fost primul om caruia ia venit ideea de a creea Minecraft")
         scor+=1
     else:
-     print("Total gresit. Minecraft a fost creeat de echipa Mojang.")
-play()
+        print("Total gresit. Minecraft a fost creeat de echipa Mojang.")
+    return scor
