@@ -20,9 +20,3 @@ def play():
     else:
         print("gresit")
     return scor
-play()
-
-
-
-
-
