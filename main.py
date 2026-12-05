@@ -27,7 +27,7 @@ print(f"Salut {nume}!")
 
 print("Succes! Ai fost inregistrat cu succes!")
 
-print("Categoriile disponibile (Pentru alegere, scrieti doar cifra categoriei.) \n \n 1. Limbi de programare \n 2. Matematica \n 3. Jocuri video \n 4. Stiinta \n 5. Muzica \n \n Scrieti 0 pentru iesire. \n ===============================================")
+print("Categoriile disponibile (Pentru alegere, scrieti doar cifra categoriei.) \n \n 1. Limbaje de programare \n 2. Matematica \n 3. Jocuri video \n 4. Stiinta \n 5. Muzica \n \n Scrieti 0 pentru iesire. \n ===============================================")
 
 while True:
     alegere = int(input("Alege categoria: "))
