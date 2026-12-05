@@ -47,3 +47,4 @@ while True:
         print("Opțiune invalidă. Încearcă din nou.")
 
 print("mesaj 1")
+print("mesaj 2")
