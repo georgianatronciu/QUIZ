@@ -50,3 +50,4 @@ print("mesaj 1")
 print("mesaj 2")
 
 print("conf")
+print("altceva")
