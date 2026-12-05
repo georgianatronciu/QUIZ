@@ -45,3 +45,5 @@ while True:
         scor_total += play_muzica()
     else:
         print("Opțiune invalidă. Încearcă din nou.")
+
+print(f"Felicitari! Ai terminat jocul acesta minunat! Scorul tau de {scor_total} este foarte impresionant!")
