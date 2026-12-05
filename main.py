@@ -45,9 +45,3 @@ while True:
         scor_total += play_muzica()
     else:
         print("Opțiune invalidă. Încearcă din nou.")
-
-print("mesaj 1")
-print("mesaj 2")
-
-print("conf")
-print("altceva")
