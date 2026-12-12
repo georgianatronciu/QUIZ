@@ -41,7 +41,7 @@ while True:
     elif alegere == 3:
         scor_total += play_jocurivideo()
     elif alegere == 4:
-        scor_total += play_science()
+        scor_total += play_science(scor_total)
     elif alegere == 5:
         scor_total += play_muzica()
     else:
