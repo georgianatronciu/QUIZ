@@ -1,4 +1,4 @@
-def play():
+def play(scor):
     print("Categoria Matematica")
     scor = 0
 
