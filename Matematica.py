@@ -1,6 +1,5 @@
 def play(scor):
     print("Categoria Matematica")
-    scor = 0
 
     # intrebarea 1
     i1 = input("care este cmmdc al numerelor 2 si 4? ").lower()

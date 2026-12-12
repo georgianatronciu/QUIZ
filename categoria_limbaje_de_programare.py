@@ -1,6 +1,6 @@
 def play(scor):
     print("LIMBAJE DE PROGRAMARE")
-    scor = 0
+    
     print("una dintre cele 10 principale limbaje de programare ")
     if scor >= 1:
         hint = input("vrei un hint? ")

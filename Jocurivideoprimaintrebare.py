@@ -2,7 +2,6 @@ def play(scor):
     print("========================")
     print("Jocuri video")
     print("========================")
-    scor = 0
 #==============================
     i3=input("Ce joc s-a lansat in 2026(acest joc a fost facut de Rockstar Games)").lower()
     if i3 == "gta 6":
