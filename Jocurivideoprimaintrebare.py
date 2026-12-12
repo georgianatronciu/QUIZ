@@ -1,4 +1,4 @@
-def play():
+def play(scor):
     print("========================")
     print("Jocuri video")
     print("========================")

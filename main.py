@@ -39,7 +39,7 @@ while True:
     elif alegere == 2:
         scor_total += play_mate()
     elif alegere == 3:
-        scor_total += play_jocurivideo()
+        scor_total += play_jocurivideo(scor_total)
     elif alegere == 4:
         scor_total += play_science()
     elif alegere == 5:
