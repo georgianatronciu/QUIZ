@@ -35,9 +35,9 @@ while True:
     if alegere == 0:
         break
     elif alegere == 1:
-        scor_total += play_programare()
+        scor_total += play_programare(scor_total)
     elif alegere == 2:
-        scor_total += play_mate()
+        scor_total += play_mate(scor_total)
     elif alegere == 3:
         scor_total += play_jocurivideo()
     elif alegere == 4:

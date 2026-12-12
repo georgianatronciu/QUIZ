@@ -1,4 +1,4 @@
-def play():
+def play(scor):
     print("Categoria Matematica")
     scor = 0
 
@@ -42,5 +42,3 @@ def play():
 
     print(f"Scorul tau final este: {scor}")
     return scor
-
-play()

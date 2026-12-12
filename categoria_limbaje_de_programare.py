@@ -1,4 +1,4 @@
-def play():
+def play(scor):
     print("LIMBAJE DE PROGRAMARE")
     scor = 0
     print("una dintre cele 10 principale limbaje de programare ")
