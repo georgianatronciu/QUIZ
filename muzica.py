@@ -59,6 +59,4 @@ def play():
         scor+=1
     else:
         print("Eh, nu exact. Era pianul.")
-        return scor
-
-play()
+    return scor

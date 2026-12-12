@@ -42,5 +42,3 @@ def play():
 
     print(f"Scorul tau final este: {scor}")
     return scor
-
-play()
